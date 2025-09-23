@@ -1,54 +1,63 @@
-# Titanic Data Cleaning and Preprocessing
+# ElevateLab Internship - Titanic Data Analysis
 
 ## Project Overview
-This project involves cleaning and preprocessing the Titanic dataset to prepare it for machine learning models. The process includes handling missing values, encoding categorical variables, and scaling numerical features for optimal model performance.
+This repository contains all the internship tasks assigned during my ElevateLab internship. All tasks related to the Titanic dataset are accumulated here, including data cleaning, exploratory data analysis, and future modeling work.
 
-## Dataset
-- Dataset Name: Titanic Dataset
-- Description: Contains information about Titanic passengers, including survival status, demographics, and ticket details.
-- Source: Publicly available Titanic dataset.
+The project involves preparing the Titanic dataset for machine learning by performing thorough cleaning, preprocessing, and insightful exploratory data analysis.
 
-## Data Cleaning and Preprocessing Steps
-
-1. **Data Loading**  
-   Loaded the dataset from a CSV file.
-
-2. **Handling Missing Values**  
-   - Filled missing values in the `Age` column using the mean age.  
-   - Imputed missing values in the `Embarked` column using the most frequent category (mode).  
-   - Dropped the `Cabin` column due to a high number of missing values.
-
-3. **Categorical Variable Encoding**  
-   - Converted the `Sex` column into numeric format (male=0, female=1).  
-   - Applied one-hot encoding to the `Embarked` column to convert categories into numeric indicator variables.
-
-4. **Feature Scaling**  
-   - Standardized numerical features `Age` and `Fare` to have a mean of zero and unit variance for better model performance.
-
-5. **Dropped Irrelevant Columns**  
-   - Removed columns like `PassengerId`, `Name`, and `Ticket` that are not relevant for modeling purposes.
-
-## Tools and Libraries Used
-- Python  
-- Pandas  
-- NumPy  
-- scikit-learn (for feature scaling)  
-- Matplotlib & Seaborn (for data visualization, optional)
-
-## How to Run
-1. Ensure you have Python installed along with required libraries. Install dependencies with:  
-2. Place the `Titanic-Dataset.csv` and `data_cleaning.py` in the same directory.  
-3. Run the cleaning script from the terminal:  
-
-
-## Outcome
-- Cleaned and processed dataset ready for machine learning modeling.  
-- Missing values handled effectively, categorical variables converted to numeric format, and numerical features scaled.
-
-## Notes
-- Do not upload your virtual environment (`venv`) folder to GitHub. Include a `.gitignore` file with the line `venv/` to exclude it.  
-- This preprocessing script is designed for feature engineering and data preparation prior to model training.
+> **Note:** Originally, multiple repositories were planned, but later the approach was updated to maintain all tasks within this single repository for better management and tracking.
 
 ---
 
-This README provides a clear summary of your task, demonstrating your understanding of data cleaning and preprocessing to your intern evaluators or recruiters.
+## Dataset
+- Dataset Name: Titanic Dataset
+- Description: Details of Titanic passengers including survival status, demographics, and ticket information.
+- Source: Publicly available dataset for machine learning practice.
+
+---
+
+## Task 1: Data Cleaning and Preprocessing
+
+- Loaded the dataset and handled missing values.
+- Encoded categorical features.
+- Scaled numerical features.
+- Removed irrelevant columns.
+- Output: `cleaned_titanic.csv` generated for further analysis.
+
+---
+
+## Task 2: Exploratory Data Analysis (EDA)
+
+- Generated summary statistics and data information.
+- Created histograms and boxplots to understand feature distributions.
+- Visualized feature relationships using correlation heatmaps and pairplots.
+- Tools used: Pandas, Matplotlib, Seaborn, Plotly.
+- Scripts: `task2_exploratory_data_analysis.py`
+
+---
+
+## Tools and Libraries Used
+- Python
+- Pandas
+- NumPy
+- scikit-learn
+- Matplotlib & Seaborn
+- Plotly
+
+---
+
+## How to Run
+
+1. Clone this repository.
+2. Ensure required packages are installed:  
+
+
+pip install pandas scikit-learn matplotlib seaborn plotly
+
+
+## Run the cleaning script first:  
+python task1_data_cleaning.py
+
+
+## Then run EDA script:  
+python task2_exploratory_data_analysis.py
