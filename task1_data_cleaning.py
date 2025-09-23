@@ -24,3 +24,4 @@ df.drop(columns=['PassengerId', 'Name', 'Ticket'], inplace=True)
 
 print(df.head())
 print(df.info())
+df.to_csv("cleaned_titanic.csv", index=False)
